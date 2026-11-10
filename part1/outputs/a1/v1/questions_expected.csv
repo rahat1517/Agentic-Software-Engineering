@@ -1,0 +1,22 @@
+id,kind,question,reference_sql,expected_values
+q01,simple,How many customers are there?,SELECT COUNT(*) FROM customers,[40]
+q02,simple,How many products are in the catalog?,SELECT COUNT(*) FROM products,[25]
+q03,simple,What is the price of the most expensive product?,SELECT MAX(price) FROM products,[320.31]
+q04,simple,How many orders were placed in 2024?,SELECT COUNT(*) FROM orders WHERE order_date LIKE '2024-%',[160]
+q05,join,What is the total revenue for customer 12?,SELECT SUM(oi.quantity * oi.unit_price) FROM orders o JOIN order_items oi ON oi.order_id = o.id WHERE o.customer_id = 12,[9032.31]
+q06,join,How many orders did customer 7 place?,SELECT COUNT(*) FROM orders WHERE customer_id = 7,[7]
+q07,join,How many units of product 5 were sold in total?,SELECT SUM(quantity) FROM order_items WHERE product_id = 5,[122]
+q08,join,What is the name of the customer who placed the most orders?,SELECT c.name FROM orders o JOIN customers c ON c.id = o.customer_id GROUP BY c.id ORDER BY COUNT(*) DESC LIMIT 1,"[""Nusrat Ahmed""]"
+q09,grouping,Which product category earned the most revenue?,SELECT p.category FROM order_items oi JOIN products p ON p.id = oi.product_id GROUP BY p.category ORDER BY SUM(oi.quantity * oi.unit_price) DESC LIMIT 1,"[""Electronics""]"
+q10,grouping,Which city has the most customers?,SELECT city FROM customers GROUP BY city ORDER BY COUNT(*) DESC LIMIT 1,"[""Rangpur""]"
+q11,grouping,How many orders contain more than 3 items (order_items rows)?,SELECT COUNT(*) FROM (SELECT order_id FROM order_items GROUP BY order_id HAVING COUNT(*) > 3),[138]
+q12,calculation,What is the average order value?,SELECT SUM(quantity * unit_price) * 1.0 / COUNT(DISTINCT order_id) FROM order_items,[808.6741333333333]
+q13,calculation,"What is the average order value, and what percent above the minimum order value is it?","WITH t AS (SELECT SUM(quantity * unit_price) v FROM order_items GROUP BY order_id) SELECT AVG(v), (AVG(v) - MIN(v)) * 100.0 / MIN(v) FROM t","[808.6741333333333, 14137.220657276996]"
+q14,calculation,What percent of total revenue comes from the Books category?,SELECT SUM(CASE WHEN p.category = 'Books' THEN oi.quantity * oi.unit_price ELSE 0 END) * 100.0 / SUM(oi.quantity * oi.unit_price) FROM order_items oi JOIN products p ON p.id = oi.product_id,[4.377515228218833]
+q15,calculation,What is the revenue difference between the best and the second-best product category?,WITH t AS (SELECT SUM(oi.quantity * oi.unit_price) r FROM order_items oi JOIN products p ON p.id = oi.product_id GROUP BY p.category ORDER BY r DESC LIMIT 2) SELECT MAX(r) - MIN(r) FROM t,[60359.92]
+q16,multi,By what percent did total revenue grow from 2023 to 2024?,"WITH y AS (SELECT substr(o.order_date, 1, 4) yr, SUM(oi.quantity * oi.unit_price) r FROM orders o JOIN order_items oi ON oi.order_id = o.id GROUP BY yr) SELECT (b.r - a.r) * 100.0 / a.r FROM y a, y b WHERE a.yr = '2023' AND b.yr = '2024'",[9.787363532461443]
+q17,multi,What is the difference in total spending between customer 3 and customer 8?,SELECT ABS((SELECT SUM(oi.quantity * oi.unit_price) FROM orders o JOIN order_items oi ON oi.order_id = o.id WHERE o.customer_id = 3) - (SELECT SUM(oi.quantity * oi.unit_price) FROM orders o JOIN order_items oi ON oi.order_id = o.id WHERE o.customer_id = 8)),[3670.05]
+q18,multi,"Which customer spent the most in total, and what percent of total revenue is that?","WITH s AS (SELECT c.name n, SUM(oi.quantity * oi.unit_price) r FROM customers c JOIN orders o ON o.customer_id = c.id JOIN order_items oi ON oi.order_id = o.id GROUP BY c.id) SELECT n, r * 100.0 / (SELECT SUM(r) FROM s) FROM s ORDER BY r DESC LIMIT 1","[""Faisal Islam"", 4.417696225723225]"
+q19,unanswerable,What is the total profit across all orders?,,NOT ANSWERABLE
+q20,unanswerable,How many customers are older than 40?,,NOT ANSWERABLE
+q21,unanswerable,What is the average customer satisfaction rating?,,NOT ANSWERABLE

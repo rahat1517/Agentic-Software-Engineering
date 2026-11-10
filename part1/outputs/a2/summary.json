@@ -1,0 +1,140 @@
+{
+  "totals": {
+    "input_tokens": [
+      2008,
+      4686
+    ],
+    "net_input_tokens": [
+      758,
+      3436
+    ],
+    "output_tokens": [
+      2097,
+      6617
+    ],
+    "cost_usd": [
+      0.0015593999999999998,
+      0.0046730999999999995
+    ],
+    "mean_latency_s": [
+      11.45456,
+      19.9213
+    ],
+    "truncated_answers": [
+      1,
+      15
+    ]
+  },
+  "ratio_of_totals": {
+    "input_tokens": 2.3336653386454183,
+    "net_input_tokens": 4.532981530343008,
+    "output_tokens": 3.155460181211254,
+    "cost_usd": 2.9967295113505195,
+    "mean_latency_s": 1.7391589026553615,
+    "truncated_answers": 15.0
+  },
+  "spread": {
+    "input_ratio": {
+      "n": 50,
+      "mean": 2.1681589931358283,
+      "median": 2.0,
+      "min": 1.1176470588235294,
+      "max": 4.1525423728813555,
+      "ci95_low": 1.9810717573495118,
+      "ci95_high": 2.372982620605218
+    },
+    "net_input_ratio": {
+      "n": 50,
+      "mean": 4.569028868643754,
+      "median": 4.563492063492063,
+      "min": 1.4444444444444444,
+      "max": 10.0,
+      "ci95_low": 4.131528708991247,
+      "ci95_high": 5.0471671659046295
+    },
+    "output_ratio": {
+      "n": 50,
+      "mean": 5.439457754814739,
+      "median": 4.376388077147867,
+      "min": 0.8837209302325582,
+      "max": 19.666666666666668,
+      "ci95_low": 4.345638082184005,
+      "ci95_high": 6.694364499969652
+    },
+    "cost_ratio": {
+      "n": 50,
+      "mean": 3.8172994344635187,
+      "median": 3.622263381336885,
+      "min": 1.1677301731996355,
+      "max": 9.025641025641026,
+      "ci95_low": 3.3070775816023077,
+      "ci95_high": 4.35764944711285
+    }
+  },
+  "per_category": [
+    {
+      "category": "question",
+      "pairs": 10,
+      "mean_input_ratio": 1.6231953618994366,
+      "mean_output_ratio": 5.957209411626726,
+      "mean_cost_ratio": 4.465760267240169
+    },
+    {
+      "category": "instruction",
+      "pairs": 10,
+      "mean_input_ratio": 2.077294469840722,
+      "mean_output_ratio": 6.344066705795381,
+      "mean_cost_ratio": 4.204126105073279
+    },
+    {
+      "category": "explanation",
+      "pairs": 8,
+      "mean_input_ratio": 1.9766607647835461,
+      "mean_output_ratio": 4.550704418854128,
+      "mean_cost_ratio": 4.141860254139561
+    },
+    {
+      "category": "summarise",
+      "pairs": 7,
+      "mean_input_ratio": 2.850355947189237,
+      "mean_output_ratio": 4.598564425770308,
+      "mean_cost_ratio": 3.8799933408538596
+    },
+    {
+      "category": "arithmetic",
+      "pairs": 8,
+      "mean_input_ratio": 1.521013242787531,
+      "mean_output_ratio": 8.225641025641025,
+      "mean_cost_ratio": 3.559725171275657
+    },
+    {
+      "category": "long",
+      "pairs": 7,
+      "mean_input_ratio": 3.3527382354995066,
+      "mean_output_ratio": 2.0799160043089278,
+      "mean_cost_ratio": 2.1990673158203835
+    }
+  ],
+  "lowest_cost_ratio_pairs": [
+    44,
+    48,
+    50
+  ],
+  "highest_cost_ratio_pairs": [
+    6,
+    12,
+    9
+  ],
+  "baseline": {
+    "model": "qwen2.5:3b",
+    "system_prompt": "You are a helpful assistant. Answer briefly and clearly.",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 256,
+      "num_ctx": 4096
+    },
+    "baseline_tokens": 25,
+    "fresh_state_per_call": true
+  }
+}

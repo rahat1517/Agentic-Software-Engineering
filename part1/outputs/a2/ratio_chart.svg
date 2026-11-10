@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" font-family="sans-serif" font-size="11">
+<rect width="1000" height="430" fill="white"/>
+<text x="500.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">Bangla / English total cost ratio per prompt pair (hover a bar for details)</text>
+<line x1="60" x2="980" y1="360.0" y2="360.0" stroke="#e5e5e5"/><text x="54" y="364.0" text-anchor="end">0x</text>
+<line x1="60" x2="980" y1="297.55165289256195" y2="297.55165289256195" stroke="#e5e5e5"/><text x="54" y="301.55165289256195" text-anchor="end">2x</text>
+<line x1="60" x2="980" y1="235.10330578512395" y2="235.10330578512395" stroke="#e5e5e5"/><text x="54" y="239.10330578512395" text-anchor="end">4x</text>
+<line x1="60" x2="980" y1="172.65495867768595" y2="172.65495867768595" stroke="#e5e5e5"/><text x="54" y="176.65495867768595" text-anchor="end">6x</text>
+<line x1="60" x2="980" y1="110.20661157024793" y2="110.20661157024793" stroke="#e5e5e5"/><text x="54" y="114.20661157024793" text-anchor="end">8x</text>
+<rect x="61.0" y="274.3" width="16.4" height="85.7" fill="#2a6fdb"><title>pair 1 (question): cost x2.75, input x1.55, output x3.78</title></rect>
+<text x="69.2" y="374" text-anchor="middle">1</text>
+<rect x="79.4" y="158.1" width="16.4" height="201.9" fill="#2a6fdb"><title>pair 2 (question): cost x6.47, input x1.97, output x7.67</title></rect>
+<rect x="97.8" y="289.9" width="16.4" height="70.1" fill="#2a6fdb"><title>pair 3 (question): cost x2.24, input x1.44, output x2.77</title></rect>
+<rect x="116.2" y="234.7" width="16.4" height="125.3" fill="#2a6fdb"><title>pair 4 (question): cost x4.01, input x1.61, output x5.54</title></rect>
+<rect x="134.6" y="239.0" width="16.4" height="121.0" fill="#2a6fdb"><title>pair 5 (question): cost x3.88, input x1.27, output x4.25</title></rect>
+<text x="142.8" y="374" text-anchor="middle">5</text>
+<rect x="153.0" y="78.2" width="16.4" height="281.8" fill="#2a6fdb"><title>pair 6 (question): cost x9.03, input x1.76, output x14.64</title></rect>
+<rect x="171.4" y="287.1" width="16.4" height="72.9" fill="#2a6fdb"><title>pair 7 (question): cost x2.34, input x1.59, output x2.53</title></rect>
+<rect x="189.8" y="255.1" width="16.4" height="104.9" fill="#2a6fdb"><title>pair 8 (question): cost x3.36, input x1.59, output x5.50</title></rect>
+<rect x="208.2" y="112.7" width="16.4" height="247.3" fill="#2a6fdb"><title>pair 9 (question): cost x7.92, input x1.66, output x9.85</title></rect>
+<rect x="226.6" y="276.5" width="16.4" height="83.5" fill="#2a6fdb"><title>pair 10 (question): cost x2.67, input x1.80, output x3.06</title></rect>
+<text x="234.8" y="374" text-anchor="middle">10</text>
+<rect x="245.0" y="296.2" width="16.4" height="63.8" fill="#d9822b"><title>pair 11 (instruction): cost x2.04, input x1.97, output x2.05</title></rect>
+<rect x="263.4" y="111.7" width="16.4" height="248.3" fill="#d9822b"><title>pair 12 (instruction): cost x7.95, input x2.50, output x10.11</title></rect>
+<rect x="281.8" y="145.0" width="16.4" height="215.0" fill="#d9822b"><title>pair 13 (instruction): cost x6.89, input x2.22, output x19.33</title></rect>
+<rect x="300.2" y="268.2" width="16.4" height="91.8" fill="#d9822b"><title>pair 14 (instruction): cost x2.94, input x1.94, output x5.00</title></rect>
+<rect x="318.6" y="286.9" width="16.4" height="73.1" fill="#d9822b"><title>pair 15 (instruction): cost x2.34, input x1.97, output x2.37</title></rect>
+<text x="326.8" y="374" text-anchor="middle">15</text>
+<rect x="337.0" y="232.2" width="16.4" height="127.8" fill="#d9822b"><title>pair 16 (instruction): cost x4.09, input x2.03, output x4.41</title></rect>
+<rect x="355.4" y="113.4" width="16.4" height="246.6" fill="#d9822b"><title>pair 17 (instruction): cost x7.90, input x1.94, output x9.85</title></rect>
+<rect x="373.8" y="279.9" width="16.4" height="80.1" fill="#d9822b"><title>pair 18 (instruction): cost x2.56, input x2.24, output x2.82</title></rect>
+<rect x="392.2" y="293.9" width="16.4" height="66.1" fill="#d9822b"><title>pair 19 (instruction): cost x2.12, input x1.97, output x2.33</title></rect>
+<rect x="410.6" y="259.9" width="16.4" height="100.1" fill="#d9822b"><title>pair 20 (instruction): cost x3.21, input x2.00, output x5.17</title></rect>
+<text x="418.8" y="374" text-anchor="middle">20</text>
+<rect x="429.0" y="228.9" width="16.4" height="131.1" fill="#2e9e6b"><title>pair 21 (explanation): cost x4.20, input x2.15, output x4.82</title></rect>
+<rect x="447.4" y="148.2" width="16.4" height="211.8" fill="#2e9e6b"><title>pair 22 (explanation): cost x6.78, input x2.50, output x7.76</title></rect>
+<rect x="465.8" y="243.8" width="16.4" height="116.2" fill="#2e9e6b"><title>pair 23 (explanation): cost x3.72, input x2.00, output x3.94</title></rect>
+<rect x="484.2" y="289.1" width="16.4" height="70.9" fill="#2e9e6b"><title>pair 24 (explanation): cost x2.27, input x2.09, output x2.29</title></rect>
+<rect x="502.6" y="227.7" width="16.4" height="132.3" fill="#2e9e6b"><title>pair 25 (explanation): cost x4.24, input x1.34, output x4.79</title></rect>
+<text x="510.8" y="374" text-anchor="middle">25</text>
+<rect x="521.0" y="255.8" width="16.4" height="104.2" fill="#2e9e6b"><title>pair 26 (explanation): cost x3.34, input x2.22, output x3.46</title></rect>
+<rect x="539.4" y="212.6" width="16.4" height="147.4" fill="#2e9e6b"><title>pair 27 (explanation): cost x4.72, input x1.43, output x5.22</title></rect>
+<rect x="557.8" y="239.4" width="16.4" height="120.6" fill="#2e9e6b"><title>pair 28 (explanation): cost x3.86, input x2.08, output x4.13</title></rect>
+<rect x="576.2" y="304.3" width="16.4" height="55.7" fill="#a64ca6"><title>pair 29 (arithmetic): cost x1.78, input x1.12, output x3.67</title></rect>
+<rect x="594.6" y="231.2" width="16.4" height="128.8" fill="#a64ca6"><title>pair 30 (arithmetic): cost x4.12, input x1.61, output x11.67</title></rect>
+<text x="602.8" y="374" text-anchor="middle">30</text>
+<rect x="613.0" y="273.5" width="16.4" height="86.5" fill="#a64ca6"><title>pair 31 (arithmetic): cost x2.77, input x1.53, output x5.25</title></rect>
+<rect x="631.4" y="178.5" width="16.4" height="181.5" fill="#a64ca6"><title>pair 32 (arithmetic): cost x5.81, input x1.19, output x19.67</title></rect>
+<rect x="649.8" y="299.4" width="16.4" height="60.6" fill="#a64ca6"><title>pair 33 (arithmetic): cost x1.94, input x1.72, output x2.04</title></rect>
+<rect x="668.2" y="310.5" width="16.4" height="49.5" fill="#a64ca6"><title>pair 34 (arithmetic): cost x1.59, input x1.24, output x1.83</title></rect>
+<rect x="686.6" y="207.7" width="16.4" height="152.3" fill="#a64ca6"><title>pair 35 (arithmetic): cost x4.88, input x2.13, output x6.93</title></rect>
+<text x="694.8" y="374" text-anchor="middle">35</text>
+<rect x="705.0" y="185.6" width="16.4" height="174.4" fill="#a64ca6"><title>pair 36 (arithmetic): cost x5.58, input x1.62, output x14.75</title></rect>
+<rect x="723.4" y="222.6" width="16.4" height="137.4" fill="#c0392b"><title>pair 37 (summarise): cost x4.40, input x3.33, output x5.00</title></rect>
+<rect x="741.8" y="192.6" width="16.4" height="167.4" fill="#c0392b"><title>pair 38 (summarise): cost x5.36, input x3.21, output x6.94</title></rect>
+<rect x="760.2" y="288.6" width="16.4" height="71.4" fill="#c0392b"><title>pair 39 (summarise): cost x2.29, input x2.90, output x1.38</title></rect>
+<rect x="778.6" y="252.4" width="16.4" height="107.6" fill="#c0392b"><title>pair 40 (summarise): cost x3.45, input x2.61, output x4.25</title></rect>
+<text x="786.8" y="374" text-anchor="middle">40</text>
+<rect x="797.0" y="250.0" width="16.4" height="110.0" fill="#c0392b"><title>pair 41 (summarise): cost x3.52, input x2.63, output x4.67</title></rect>
+<rect x="815.4" y="233.2" width="16.4" height="126.8" fill="#c0392b"><title>pair 42 (summarise): cost x4.06, input x2.20, output x5.29</title></rect>
+<rect x="833.8" y="232.6" width="16.4" height="127.4" fill="#c0392b"><title>pair 43 (summarise): cost x4.08, input x3.07, output x4.67</title></rect>
+<rect x="852.2" y="323.5" width="16.4" height="36.5" fill="#7f8c8d"><title>pair 44 (long): cost x1.17, input x3.52, output x1.00</title></rect>
+<rect x="870.6" y="302.2" width="16.4" height="57.8" fill="#7f8c8d"><title>pair 45 (long): cost x1.85, input x3.35, output x1.70</title></rect>
+<text x="878.8" y="374" text-anchor="middle">45</text>
+<rect x="889.0" y="315.4" width="16.4" height="44.6" fill="#7f8c8d"><title>pair 46 (long): cost x1.43, input x2.63, output x1.31</title></rect>
+<rect x="907.4" y="237.8" width="16.4" height="122.2" fill="#7f8c8d"><title>pair 47 (long): cost x3.91, input x3.47, output x4.12</title></rect>
+<rect x="925.8" y="317.7" width="16.4" height="42.3" fill="#7f8c8d"><title>pair 48 (long): cost x1.36, input x3.25, output x1.21</title></rect>
+<rect x="944.2" y="225.7" width="16.4" height="134.3" fill="#7f8c8d"><title>pair 49 (long): cost x4.30, input x4.15, output x4.34</title></rect>
+<rect x="962.6" y="317.0" width="16.4" height="43.0" fill="#7f8c8d"><title>pair 50 (long): cost x1.38, input x3.08, output x0.88</title></rect>
+<text x="970.8" y="374" text-anchor="middle">50</text>
+<line x1="60" x2="980" y1="328.77582644628103" y2="328.77582644628103" stroke="black" stroke-dasharray="4 3"/><text x="980" y="324.77582644628103" text-anchor="end">1x = same cost</text>
+<line x1="60" x2="980" y1="240.80797995179768" y2="240.80797995179768" stroke="#c0392b"/><text x="64" y="236.80797995179768" fill="#c0392b">mean 3.82x</text>
+<text x="500.0" y="394" text-anchor="middle">pair id</text>
+<rect x="60" y="406" width="12" height="12" fill="#2a6fdb"/><text x="76" y="416">question</text>
+<rect x="210" y="406" width="12" height="12" fill="#d9822b"/><text x="226" y="416">instruction</text>
+<rect x="360" y="406" width="12" height="12" fill="#2e9e6b"/><text x="376" y="416">explanation</text>
+<rect x="510" y="406" width="12" height="12" fill="#a64ca6"/><text x="526" y="416">arithmetic</text>
+<rect x="660" y="406" width="12" height="12" fill="#c0392b"/><text x="676" y="416">summarise</text>
+<rect x="810" y="406" width="12" height="12" fill="#7f8c8d"/><text x="826" y="416">long</text>
+</svg>

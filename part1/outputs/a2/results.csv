@@ -1,0 +1,229 @@
+id,language,prompt,output,input_tokens,output_tokens,cost_usd,latency_s,category,baseline_tokens,net_input_tokens,truncated,done_reason,cache_retries
+1,english,What is the capital of Bangladesh?,The capital of Bangladesh is Dhaka.,31,9,0.00001005,1.885,question,25,6,0,stop,0
+1,bangla,বাংলাদেশের রাজধানী কী?,বাংলাদেশের রাজধানী হল কোরিয়া।,48,34,0.00002760,5.668,question,25,23,0,stop,0
+2,english,Who wrote the national anthem of Bangladesh?,"The national anthem of Bangladesh, ""Amar Sonar Bangla"" (My Golden Bengal), was written by Rabindranath Tagore.",32,30,0.00002280,7.756,question,25,7,0,stop,0
+2,bangla,বাংলাদেশের জাতীয় সংগীত কে লিখেছেন?,বাংলাদেশের জাতীয় সংগীত কে লিখেছেন নি। এটি বাংলাদেশের জাতীয় সংগীত কর্তৃপক্ষ এবং বাংলাদেশের জাতীয় সংগীত পরিদর্শনের মাধ্যমে প্রকাশিত হয়। এটি বাংলাদেশের জাতীয় সংগীত এবং জাতীয় প্রতিষ্ঠানের সাথে যুক্ত হয়।,63,230,0.00014745,22.795,question,25,38,0,stop,0
+3,english,How many days are there in a leap year?,There are 366 days in a leap year.,34,13,0.00001290,3.555,question,25,9,0,stop,0
+3,bangla,একটি অধিবর্ষে কতদিন থাকে?,একটি অধিবর্ষে প্রায় 180 দিন থাকে।,49,36,0.00002895,5.735,question,25,24,0,stop,0
+4,english,Which is the longest river in the world?,The longest river in the world is the Nile in Africa.,33,13,0.00001275,3.314,question,25,8,0,stop,0
+4,bangla,বিশ্বের দীর্ঘতম নদী কোনটি?,"বিশ্বের দীর্ঘতম নদী হল জাম্বাই (Ganges) যা প্রায় 2,525 কিলোমিটার লম্বা।",53,72,0.00005115,8.023,question,25,28,0,stop,0
+5,english,Why is the sky blue?,"The sky appears blue because of the way Earth's atmosphere scatters sunlight. Blue light is scattered more than other colors because it travels as shorter, smaller waves. This scattering is called Rayleigh scattering, and it causes the sky to appear blue during the day.",30,53,0.00003630,6.808,question,25,5,0,stop,0
+5,bangla,আকাশ নীল কেন?,"আকাশ নীল হয় কারণ পৃথিবীর ভেতর বায়ুমণ্ডলের রং নীল হলে, আকাশ তার উপর প্রবেশ করে নীল হয়। এটি পৃথিবীর ভেতর বায়ুমণ্ডলের রং এবং আকাশের রং মধ্যে একটি প্রবাহিত সমতল বিন্দুতে সমান রেখার উপর প্রবেশ করে নীল হয়।",38,225,0.00014070,19.844,question,25,13,0,stop,0
+6,english,What is the largest planet in the solar system?,The largest planet in the solar system is Jupiter.,34,11,0.00001170,3.138,question,25,9,0,stop,0
+6,bangla,সৌরজগতের সবচেয়ে বড় গ্রহ কোনটি?,সৌরজগতের সবচেয়ে বড় গ্রহ হল সোর্য (Surya) বা জেল্ড (Jyestha) অথবা সূর্য (Surya) নামেও পরিচিত হিব্রু ধর্মের মতে। এটি সৌরজগতের ব্যাপকভাবে পরিচিত এবং ব্যবহৃত গ্রহ।,60,161,0.00010560,15.186,question,25,35,0,stop,0
+7,english,Where are the Sundarbans located?,"The Sundarbans are located in the delta region of the Ganges, Brahmaputra, and Meghna rivers in India and Bangladesh.",32,30,0.00002280,6.586,question,25,7,0,stop,0
+7,bangla,সুন্দরবন কোথায় অবস্থিত?,"সুন্দরবন অবস্থিত হল বাংলাদেশের উত্তর-পূর্ব অঞ্চলে, মালিকানা জেলার মধ্যে।",51,76,0.00005325,15.433,question,25,26,0,stop,0
+8,english,What do bees make?,Bees make honey.,29,6,0.00000795,10.062,question,25,4,0,stop,0
+8,bangla,মৌমাছি কী তৈরি করে?,মৌমাছি তৈরি হয় বন্ধুক থেকে।,46,33,0.00002670,11.153,question,25,21,0,stop,0
+9,english,How many continents are there on Earth?,"There are 7 continents on Earth: Africa, Antarctica, Asia, Australia, Europe, North America, and South America.",32,26,0.00002040,6.899,question,25,7,0,stop,0
+9,bangla,পৃথিবীতে কয়টি মহাদেশ আছে?,"পৃথিবীতে কয়েকটি মহাদেশ থাকে, যারা প্রাকৃতিকভাবে নামকরণ করা হয় এবং সামান্যভাবে ব্যবহৃত হয়। সাধারণভাবে, পৃথিবী থেকে বিভিন্ন মহাদেশ বিশিষ্ট পর্যায় থেকে বিশিষ্ট হয়, যারা প্রায় পাঁচটি হলে বিশ্ব মহাদেশ, পৃথিবী মহাদেশ, ভূমি মহাদেশ, জল মহাদেশ",53,256,0.00016155,33.671,question,25,28,1,length,0
+10,english,When did Bangladesh become independent?,"Bangladesh became independent on March 26, 1971.",30,17,0.00001470,12.250,question,25,5,0,stop,0
+10,bangla,বাংলাদেশ কবে স্বাধীন হয়েছে?,বাংলাদেশ স্বাধীন হয়েছে ১৯৭৩ সালের ২৩শে মে।,54,52,0.00003930,9.995,question,25,29,0,stop,0
+11,english,Write a short poem about rain.,"Raindrops kiss the earth,
+A symphony of beat,
+Each splash a gentle sigh,
+In nature's soft embrace lie.
+
+Dew-kissed leaves in silver chains,
+Under the veil of rain,
+The world is washed in grace,
+In every droplet's place.",31,56,0.00003825,13.043,instruction,25,6,0,stop,0
+11,bangla,বৃষ্টি নিয়ে একটি ছোট কবিতা লেখো।,"ভূমির হাত থেকে বৃষ্টি জল,
+প্রেমের রেকর্ড তৈরি করে জল।
+বৃষ্টি হাত নেয় পাখির বাড়িতে,
+বাতাসের মতো জল জল জল জল।",61,115,0.00007815,16.392,instruction,25,36,0,stop,0
+12,english,List three healthy breakfast foods.,"1. Oatmeal
+2. Greek yogurt with berries
+3. Avocado toast",30,19,0.00001590,10.029,instruction,25,5,0,stop,0
+12,bangla,স্বাস্থ্যকর সকালের নাস্তার তিনটি খাবারের নাম লেখো।,"সকালের নাস্তাটির তিনটি খাবার হতে পারে:
+
+1. কুচকি (কুচকা)
+2. কাজো
+3. কুচকি ও কাজোর মিশ্রণ (কুচকি-কাজো মিষ্টি)
+
+এই তিনটি খাবার সাধারণত সকালের নাস্তার সবচেয়ে সামান্য খাবারগুলিতে বিবেচিত হয়।",75,192,0.00012645,28.812,instruction,25,50,0,stop,0
+13,english,"Translate ""thank you"" into Spanish.",Gracias,32,3,0.00000660,12.500,instruction,25,7,0,stop,0
+13,bangla,"""ধন্যবাদ"" কথাটি স্প্যানিশ ভাষায় অনুবাদ করো।","""ধন্যবাদ"" স্প্যানিশ ভাষায় ""gracias"" শব্দটি অনুবাদ করা যায়।",71,58,0.00004545,12.709,instruction,25,46,0,stop,0
+14,english,Suggest a name for a pet cat.,Whiskers,33,4,0.00000735,2.382,instruction,25,8,0,stop,0
+14,bangla,আমার পোষা বিড়ালের জন্য একটি নাম বলো।,বিড়ালী আমার জন্য,64,20,0.00002160,3.156,instruction,25,39,0,stop,0
+15,english,Write a polite email asking for a day off.,"Subject: Request for Day Off
+
+Dear [Manager's Name],
+
+I hope this email finds you well. I am writing to request a day off on [specific date]. I understand that this may cause some inconvenience, but I am currently dealing with a personal matter that requires my attention.
+
+I am more than willing to cover any shifts or responsibilities that may arise during my absence. Please let me know if there are any specific arrangements or tasks I should prepare for.
+
+Thank you for your understanding and support.
+
+Best regards,
+[Your Name]",34,108,0.00006990,11.248,instruction,25,9,0,stop,0
+15,bangla,একদিনের ছুটি চেয়ে একটি ভদ্র ইমেইল লেখো।,"স্যার,
+
+আজকের একদিনের ছুটি আমাদের বিশেষভাবে আশ্চর্যজনক এবং প্রিমিটিভ হবে। এই ছুটির মাধ্যমে আমরা নিজেদের প্রাণপণে প্রেম করা একটি প্রাকৃতিক জায়গায় থাকতে পারি। এটি আমাদের মনে প্রবেশ করে আমাদের জীবনের সবচেয়ে প্রাথমিক অংশ পরিচালনা করবে।
+
+আমাদের এই ছুট",67,256,0.00016365,21.480,instruction,25,42,1,length,0
+16,english,Describe how to make a cup of tea in three steps.,"1. Boil water in a kettle.
+2. While water is boiling, prepare your tea by either warming your cup or placing tea leaves in a tea infuser.
+3. Once water is boiled, pour over the tea, following the recommended steeping time for your tea type.",36,58,0.00004020,8.060,instruction,25,11,0,stop,0
+16,bangla,তিনটি ধাপে এক কাপ চা বানানোর পদ্ধতি বর্ণনা করো।,"তিনটি ধাপে এক কাপ চা বানানোর পদ্ধতি হল:
+
+1. প্রথম ধাপ: চা পাতা এবং পানি সুইট প্রস্তুত করা। পানি পাতার সাথে মিশিয়ে যাওয়া প্রথম প্রস্তুত হয়ে গেল।
+
+2. দ্বিতীয় ধাপ: পাতা পানি এবং প্রস্তুত পানি মিশিয়ে যাওয়া হয়ে যায়। এটি প্রথম প্রস্তুত পানি",73,256,0.00016455,21.832,instruction,25,48,1,length,0
+17,english,Suggest two ways to save water at home.,"1. Fix leaky faucets and pipes promptly.
+2. Use a watering can or a spray nozzle when watering plants.",34,26,0.00002070,3.501,instruction,25,9,0,stop,0
+17,bangla,ঘরে পানি সাশ্রয় করার দুটি উপায় বলো।,1. পানি সাশ্রয় করার জন্য ঘরের পানি বাড়ি করা এবং পানি বাড়ি থেকে পানি বাড়ি থেকে ঘরে পানি পানি বাড়ি থেকে ঘরে পানি পানি বাড়ি থেকে ঘরে পানি পানি বাড়ি থেকে ঘরে পানি পানি বাড়ি থেকে ঘরে পানি পানি বাড়ি থেকে ঘরে পানি পানি বাড়ি থেকে ঘরে পানি পানি,66,256,0.00016350,21.425,instruction,25,41,1,length,0
+18,english,Write a one-line slogan for a bookshop.,"""Unlock Worlds, One Page at a Time.""",34,11,0.00001170,2.282,instruction,25,9,0,stop,0
+18,bangla,একটি বইয়ের দোকানের জন্য এক লাইনের স্লোগান লেখো।,"""বইয়ের প্রিন্সিপ্ল এক লাইনে""",76,31,0.00003000,4.619,instruction,25,51,0,stop,0
+19,english,"Sort these fruits alphabetically: banana, apple, mango.","apple, banana, mango",36,6,0.00000900,3.494,instruction,25,11,0,stop,0
+19,bangla,"এই ফলগুলো বর্ণানুক্রমে সাজাও: কলা, আপেল, আম।","আম, আপেল, কলা",71,14,0.00001905,2.798,instruction,25,46,0,stop,0
+20,english,"Rewrite this sentence in the past tense: ""She walks to school.""",She walked to school.,39,6,0.00000945,7.673,instruction,25,14,0,stop,0
+20,bangla,"এই বাক্যটি অতীত কালে লেখো: ""সে হেঁটে স্কুলে যায়।""","""সে হেঁটে যায় স্কুলে যান।""",78,31,0.00003030,6.960,instruction,25,53,0,stop,0
+21,english,Explain what photosynthesis is in two sentences.,"Photosynthesis is the process by which plants convert light energy into chemical energy stored in glucose, using sunlight, carbon dioxide, and water.",34,28,0.00002190,4.865,explanation,25,9,0,stop,0
+21,bangla,সালোকসংশ্লেষণ কী তা দুই বাক্যে ব্যাখ্যা করো।,"সালোকসংশ্লেষণ: এক বাক্যে দুটি বিভিন্ন সামগ্রিক বা সামঞ্জস্যগুলির মধ্যে সম্পর্ক বা সম্পর্ক সংযুক্ত করে।
+
+অনুবাদ: The identification of different aspects or topics within a sentence and their connection or relationship.",73,135,0.00009195,14.462,explanation,25,48,0,stop,0
+22,english,Explain what inflation means.,"Inflation is a general increase in prices and fall in the purchasing value of money. When inflation is positive, it reduces the purchasing power of money over time.",30,33,0.00002430,5.239,explanation,25,5,0,stop,0
+22,bangla,মুদ্রাস্ফীতি বলতে কী বোঝায় তা ব্যাখ্যা করো।,মুদ্রাস্ফীতি বলতে একটি সংখ্যালাভ বা সংখ্যালাভী প্রক্রিয়ার মাধ্যমে মুদ্রার বিক্রয় বা প্রণালী থেকে বাড়ানো বা বাড়াতে পারা সংখ্যা বোঝায়। এটি মুদ্রার মূল্য বা মূল্যাংকনের পরিবর্তে মুদ্রার বিক্রয় বা প্রণালী থেকে বাড়ানো সংখ্যা বো,75,256,0.00016485,25.796,explanation,25,50,1,length,0
+23,english,What is the difference between weather and climate?,"Weather refers to short-term atmospheric conditions at a particular location, including temperature, humidity, wind, and precipitation over a short period (hours to weeks). Climate, on the other hand, describes the long-term average of weather conditions in a location, typically over many years, which helps define the typical weather patterns and conditions.",33,65,0.00004395,10.318,explanation,25,8,0,stop,0
+23,bangla,আবহাওয়া ও জলবায়ুর মধ্যে পার্থক্য কী?,আবহাওয়া ও জলবায়ুর মধ্যে পার্থক্য হল সম্পর্কে বিষয়গত বিষয় এবং বৈশিষ্ট্য। আবহাওয়া হল জলবায়ুর একটি অংশ যা বায়ু এবং জলের সমষ্টিত একটি সাধারণ বৈশিষ্ট্য। আবহাওয়া বা জলবায়ু একটি বিশিষ্ট এবং সংক্রান্ত পরিসংখ্যান প্রক্রিয়া হিসেবে বিব,66,256,0.00016350,30.985,explanation,25,41,1,length,0
+24,english,Explain how a vaccine works in simple words.,"A vaccine works by mimicking an actual infection. Here's how it happens:
+
+1. A vaccine contains a harmless piece of a virus or bacteria, or the bacteria itself.
+2. When you get the vaccine, your immune system recognizes it as an invader and starts to create antibodies to fight it.
+3. After this, if you are later exposed to the real virus or bacteria, your immune system will already know how to fight it off because of the antibodies it created.
+4. This helps your body stay healthy and prevents you from getting sick.",34,112,0.00007230,21.671,explanation,25,9,0,stop,0
+24,bangla,সহজ ভাষায় ব্যাখ্যা করো টিকা কীভাবে কাজ করে।,"টিকা একটি কম্পিউটার প্রোগ্রাম যা বিভিন্ন সফটওয়েব সিস্টেম এবং ডেটা স্ট্যাম্প করে থাকে। এটি কাজ করে এমন কিছু করে: 
+
+1. সফটওয়েব সিস্টেম এবং ডেটা স্ট্যাম্প করে থাকে।
+2. কম্পিউটারে যোগ দেয়া হয়।
+3. বিভিন্ন কম্পিউটার প্রোগ্রাম এবং সাইটগুলো থেকে ব্য",71,256,0.00016425,32.838,explanation,25,46,1,length,0
+25,english,What is an algorithm?,"An algorithm is a step-by-step procedure to solve a problem or perform a task, expressed as a set of well-defined instructions in a language that can be understood by machines or humans.",29,38,0.00002715,11.613,explanation,25,4,0,stop,0
+25,bangla,অ্যালগরিদম কী?,অ্যালগরিদম হল একটি প্রক্রিয়া যা একটি সমস্যা সমাধানের পদক্ষেপ বিশ্লেষণ করে। এটি সাধারণত একটি সিস্টেম বা প্রোগ্রাম এবং এটি করে যায় একটি সিস্টেম বা প্রোগ্রাম একটি কাজ করার জন্য।,39,182,0.00011505,25.352,explanation,25,14,0,stop,0
+26,english,Explain why the moon has phases.,"The moon's phases occur due to its position relative to the Sun and Earth. As the Moon orbits Earth, different amounts of its sunlit side are visible from Earth. This is because the Moon rotates on its axis in the same amount of time it takes to orbit Earth (about 27 days). As a result, we see different phases of the Moon.",32,74,0.00004920,18.012,explanation,25,7,0,stop,0
+26,bangla,চাঁদের কলার পরিবর্তন কেন হয় তা ব্যাখ্যা করো।,"চাঁদের কলার পরিবর্তন হয় কারণ চাঁদের অবস্থান পরিবর্তন হওয়ায় চাঁদের কলা বিকালে বা দূরে থেকে দেখা যায়। এটি পৃথিবীর পরিবর্তন এবং পরিবেশের পরিবর্তনের ফলে হয়। কিছু বিষয়গুলো যেমন পরিবেশের পরিবর্তন, বাতাসের পরিবর্তন, বা পরিবেশের সামগ্রিতে প্রাক",71,256,0.00016425,32.258,explanation,25,46,1,length,0
+27,english,What does a bank do?,"A bank provides various financial services such as accepting deposits, offering loans, providing currency exchange, and offering investment products. They also facilitate payments and manage transactions for their customers. Banks play a crucial role in managing money supply and facilitating economic activities.",30,49,0.00003390,15.104,explanation,25,5,0,stop,0
+27,bangla,ব্যাংক কী কাজ করে?,ব্যাংক কাজের মধ্যে নেতিবাতার এবং মোটামুটি মানসিক কাজ রয়েছে। এর মূল কাজ হল ব্যবহারকারীদের ব্যবহার করা অর্থ ও ব্যবহারের সাহায্য করা। এছাড়াও ব্যাংক কাজের মধ্যে ব্যবহারকারীদের ব্যবহার করা অর্থের প্রদান এবং মোটামুটি মানসিক কাজ রয়েছে। এছাড়াও ব্য,43,256,0.00016005,34.783,explanation,25,18,1,length,0
+28,english,Explain what a database is to a ten-year-old child.,"A database is like a big box where you keep all your favorite toys, but instead of toys, it keeps information like names, numbers, and pictures. It helps organize everything neatly so you can find what you need quickly, just like how you might keep your toys in different boxes based on their type.",37,62,0.00004275,16.289,explanation,25,12,0,stop,0
+28,bangla,দশ বছরের একটি শিশুকে ডেটাবেস কী তা বুঝিয়ে বলো।,"এক দশ বছরের শিশুকে ডেটা বুঝিয়ে বলা যায় যে, ডেটা হল জীবনের বিষয়গুলোর একটি সংক্রান্ত বা সংযোগিত তালিকা। সেগুলো যেমন শিক্ষা, শিশুর বয়স, বুদ্ধিমত্তা, প্রেম, বিপদ এবং অন্যান্য বিষয়গুলো। ডেটা বুঝতে শিশুর মনে হয় যে, এটা একটি বইয়ের",77,256,0.00016515,32.804,explanation,25,52,1,length,0
+29,english,What is 17 plus 25?,32,34,3,0.00000690,6.048,arithmetic,25,9,0,stop,0
+29,bangla,17 যোগ 25 কত?,17 + 25 = 42,38,11,0.00001230,7.097,arithmetic,25,13,0,stop,0
+30,english,What is 144 divided by 12?,12,36,3,0.00000720,4.210,arithmetic,25,11,0,stop,0
+30,bangla,144 কে 12 দিয়ে ভাগ করলে কত হয়?,144 কে 12 দিয়ে ভাগ করলে 12 হয়।,58,35,0.00002970,8.280,arithmetic,25,33,0,stop,0
+31,english,Multiply 23 by 7.,161,32,4,0.00000720,6.423,arithmetic,25,7,0,stop,0
+31,bangla,23 কে 7 দিয়ে গুণ করো।,23 ÷ 7 = 3 রেম রেম ( remainder ),49,21,0.00001995,8.574,arithmetic,25,24,0,stop,0
+32,english,What is 15 percent of 200?,30,36,3,0.00000720,7.875,arithmetic,25,11,0,stop,0
+32,bangla,200-এর 15 শতাংশ কত?,"200 का 15% = 200 * (15/100) = 30
+
+इसलिए, 200-এর 15 শতাংশ 30 হবে।",43,59,0.00004185,12.864,arithmetic,25,18,0,stop,0
+33,english,"If a book costs 120 taka and I buy 3 books, how much do I pay?","To buy 3 books that each cost 120 taka, you would pay 360 taka.",47,26,0.00002265,13.638,arithmetic,25,22,0,stop,0
+33,bangla,একটি বইয়ের দাম 120 টাকা হলে 3টি বই কিনতে কত টাকা লাগবে?,"3টি বই কিনতে 360 টাকা লাগবে।
+
+(120 টাকা x 3 = 360 টাকা)",81,53,0.00004395,19.156,arithmetic,25,56,0,stop,0
+34,english,What is the square root of 81?,The square root of 81 is 9.,34,12,0.00001230,12.265,arithmetic,25,9,0,stop,0
+34,bangla,81-এর বর্গমূল কত?,81-এর বর্গমূল 9 এখন।,42,22,0.00001950,10.678,arithmetic,25,17,0,stop,0
+35,english,A train travels 60 km in one hour. How far does it go in 4 hours?,The train would travel 240 km in 4 hours.,45,15,0.00001575,11.720,arithmetic,25,20,0,stop,0
+35,bangla,একটি ট্রেন এক ঘণ্টায় 60 কিলোমিটার যায়। 4 ঘণ্টায় এটি কত দূর যাবে?,"একটি ট্রেন এক ঘণ্টায় 60 কিলোমিটার যায়, তাহলে 4 ঘণ্টায় তার যান দূরত্ব হবে 60 * 4 = 240 কিলোমিটার।",96,104,0.00007680,13.880,arithmetic,25,71,0,stop,0
+36,english,What is 1000 minus 357?,643,37,4,0.00000795,5.244,arithmetic,25,12,0,stop,0
+36,bangla,1000 থেকে 357 বিয়োগ করলে কত হয়?,"1000 - 357 = 643
+
+1000 থেকে 357 বিয়োগ করলে 643 বাকী থাকে।",60,59,0.00004440,17.921,arithmetic,25,35,0,stop,0
+37,english,"Summarise in one sentence: ""The library opens at nine and closes at five, and members can borrow up to three books for two weeks.""","The library operates 9 AM to 5 PM, allowing members to borrow up to three books for two weeks.",54,24,0.00002250,17.853,summarise,25,29,0,stop,0
+37,bangla,"এক বাক্যে সারসংক্ষেপ করো: ""লাইব্রেরি সকাল নয়টায় খোলে এবং বিকাল পাঁচটায় বন্ধ হয়, আর সদস্যরা দুই সপ্তাহের জন্য সর্বোচ্চ তিনটি বই ধার নিতে পারেন।""",লাইব্রেরি সকাল নয়টায় খোলা হয় এবং বিকাল পাঁচটায় বন্ধ হয়। সদস্যরা দুই সপ্তাহের জন্য তিনটি বই ধার করতে পারেন।,180,120,0.00009900,30.631,summarise,25,155,0,stop,0
+38,english,"Summarise: ""Heavy rain flooded several streets in the city yesterday, and many people were late for work.""","Heavy rain caused flooding in several streets, making many people late for work.",47,16,0.00001665,13.982,summarise,25,22,0,stop,0
+38,bangla,"সংক্ষেপে লেখো: ""গতকাল ভারী বৃষ্টিতে শহরের বেশ কয়েকটি রাস্তা প্লাবিত হয়েছে এবং অনেক মানুষ কর্মস্থলে দেরিতে পৌঁছেছেন।""",গতকালে শহরের বেশ কয়েকটি রাস্তা বৃষ্টির ফলে প্লাবিত হয়েছিল এবং অনেক মানুষ কর্মস্থলে দেরিতে পৌঁছেছিলেন।,151,111,0.00008925,25.718,summarise,25,126,0,stop,0
+39,english,"Give a short title for this sentence: ""Farmers in the village started using solar pumps to irrigate their fields.""",Solar Pumps for Village Irrigation,48,8,0.00001200,21.613,summarise,25,23,0,stop,0
+39,bangla,"এই বাক্যের জন্য একটি ছোট শিরোনাম দাও: ""গ্রামের কৃষকেরা জমিতে সেচ দেওয়ার জন্য সৌর পাম্প ব্যবহার শুরু করেছেন।""","""কৃষকেরা""",139,11,0.00002745,23.352,summarise,25,114,0,stop,0
+40,english,"Shorten this sentence: ""Due to the fact that it was raining, we decided to stay at home.""",We decided to stay at home because it was raining.,46,12,0.00001410,17.971,summarise,25,21,0,stop,0
+40,bangla,"এই বাক্যটি ছোট করে লেখো: ""বৃষ্টি হচ্ছিল বলে আমরা সিদ্ধান্ত নিয়েছিলাম যে আমরা বাড়িতে থাকব।""","""বৃষ্টি হচ্ছিলে আমরা বাড়িতে থাকবে নিয়েছিলাম।""",120,51,0.00004860,20.660,summarise,25,95,0,stop,0
+41,english,"Summarise in five words: ""The new park has a playground, a lake and a small cafe.""","Park features playground, lake, cafe.",46,9,0.00001230,5.112,summarise,25,21,0,stop,0
+41,bangla,"পাঁচ শব্দে সারসংক্ষেপ করো: ""নতুন পার্কটিতে একটি খেলার মাঠ, একটি লেক এবং একটি ছোট ক্যাফে আছে।""","নতুন পার্কে: খেলার মাঠ, লেক, ছোট ক্যাফে",121,42,0.00004335,12.782,summarise,25,96,0,stop,0
+42,english,"What is the main idea of this sentence? ""Regular exercise keeps the body strong and the mind calm.""",The main idea is that regular exercise benefits both physical strength and mental calmness.,45,17,0.00001695,15.582,summarise,25,20,0,stop,0
+42,bangla,"এই বাক্যের মূল ভাব কী? ""নিয়মিত ব্যায়াম শরীরকে সবল ও মনকে শান্ত রাখে।""",এই বাক্যের মূল ভাব হল ব্যায়াম শরীরকে সবল ও মনকে শান্ত রাখার জন্য নিয়মিত প্রতিবিধান।,99,90,0.00006885,23.739,summarise,25,74,0,stop,0
+43,english,"Summarise: ""The company hired twenty new workers this month because orders have doubled.""",The company hired 20 new workers this month due to a doubling of orders.,42,18,0.00001710,19.526,summarise,25,17,0,stop,0
+43,bangla,"সংক্ষেপে লেখো: ""অর্ডার দ্বিগুণ হয়ে যাওয়ায় কোম্পানিটি এই মাসে বিশজন নতুন কর্মী নিয়োগ করেছে।""","মাসে কোম্পানি নতুন কর্মীদের নিয়োগ করেছে, কারণ অর্ডার দ্বিগুণ হয়ে গিয়েছে।",129,84,0.00006975,19.365,summarise,25,104,0,stop,0
+44,english,I am planning a trip to Cox's Bazar with my family next month. We will travel by bus and stay for three nights in a small hotel near the beach. Please suggest a simple plan for each day and tell me what to pack.,"### Day 1:
+- **Morning:** Arrive in Cox's Bazar. Check into your hotel and freshen up.
+- **Afternoon:** Explore the nearby beach and enjoy the sea breeze. Try some local seafood.
+- **Evening:** Relax at the hotel or take a leisurely walk along the beach.
+
+### Day 2:
+- **Morning:** Visit the Cox's Bazar Beach Park for a more organized beach experience.
+- **Afternoon:** Take a short trip to the nearby Teknaf Point, a popular spot for bird watching.
+- **Evening:** Enjoy a dinner at a local restaurant and perhaps watch the sunset.
+
+### Day 3:
+- **Morning:** Take a trip to the Cox's Bazar Zoo to see the local wildlife.
+- **Afternoon:** Visit the Cox's Bazar Museum to learn about the history and culture of the area.
+- **Evening:** Have a farewell dinner at a local restaurant and spend the night in the hotel.
+
+### Packing List:
+- **Clothing:** Lightweight, breathable clothing (t-shirts, shorts, swimsuits, and a light jacket for cooler evenings).
+- **Footwear:** Comfortable walking shoes for exploring.
+- **Toiletries:** Sunscreen, insect repellent, and",73,256,0.00016455,32.534,long,25,48,1,length,0
+44,bangla,আমি আগামী মাসে পরিবারের সাথে কক্সবাজার বেড়াতে যাওয়ার পরিকল্পনা করছি। আমরা বাসে যাব এবং সমুদ্রসৈকতের কাছে একটি ছোট হোটেলে তিন রাত থাকব। অনুগ্রহ করে প্রতিদিনের জন্য একটি সহজ পরিকল্পনা দাও এবং কী কী সঙ্গে নিতে হবে তা বলো।,"প্রতিদিনের পরিকল্পনা:
+
+1. সকালে: পানি খাওয়া, পানি খাওয়ার পর একটি খাবার স্বাদহীন পানি খাওয়া, পানি খাওয়ার পর একটি খাবার স্বাদহীন পানি খাওয়া।
+
+2. মধ্যরাত: সৈকের পানি খাওয়া, সৈকের পানি খাওয়ার পর একটি খাবার স্বাদহীন পানি খাওয়া।
+
+3. সামান্য সময",257,256,0.00019215,30.507,long,25,232,1,length,0
+45,english,"My neighbour's dog barks loudly every night and I cannot sleep. I want to talk to him without starting a fight. Write a short, friendly message that I can send to him.","Subject: Request for Quiet at Night
+
+Hi [Neighbor's Name],
+
+I hope you're doing well. I wanted to discuss something that might be affecting your peace of mind as well. I've noticed that my neighbor's dog barks quite loudly every night, which is making it difficult for me to sleep. I understand that you may have a busy schedule, but I was wondering if we could find a solution that works for both of us. Perhaps we could set a time during the day to walk the dog, or if you have a schedule, let me know and we can coordinate. I just want to ensure we can find a way to keep the noise to a minimum. 
+
+Thank you for your understanding.
+
+Best regards,
+[Your Name]",62,151,0.00009990,17.692,long,25,37,0,stop,0
+45,bangla,আমার প্রতিবেশীর কুকুর প্রতি রাতে জোরে ডাকে এবং আমি ঘুমাতে পারি না। ঝগড়া না বাধিয়ে আমি তাঁর সাথে কথা বলতে চাই। তাঁকে পাঠানোর জন্য একটি ছোট ও বন্ধুত্বপূর্ণ বার্তা লিখে দাও।,"স্যার, আমি এই কুকুরের সাথে যৌথ করার জন্য আপনার সাহায্য করতে পারি না। আপনি তাঁর সাথে যৌথ করার জন্য সময় নিতে পারেন এবং তাঁর কাছে আলাদা হতে পারেন। আমি এই কুকুরকে বিশেষভাবে ভালবাসি কিন্তু আপনার জীবনের সুযোগ থেকে আমি বিশেষভাবে বিস্তারিত বিশ্বাস করি",208,256,0.00018480,30.232,long,25,183,1,length,0
+46,english,A shop sells pens for 10 taka each and notebooks for 50 taka each. Rina buys 4 pens and 2 notebooks and pays with a 200 taka note. How much change should she get back? Show your steps.,"To determine how much change Rina should get back, we need to follow these steps:
+
+1. Calculate the total cost of the pens.
+2. Calculate the total cost of the notebooks.
+3. Add the costs from steps 1 and 2 to get the total amount spent.
+4. Subtract the total amount spent from the amount Rina paid (200 taka).
+
+Let's do the calculations:
+
+1. Cost of pens: 4 pens * 10 taka/pen = 40 taka
+2. Cost of notebooks: 2 notebooks * 50 taka/notebook = 100 taka
+3. Total amount spent: 40 taka + 100 taka = 140 taka
+4. Change received: 200 taka - 140 taka = 60 taka
+
+Rina should get back 60 taka.",79,196,0.00012945,21.414,long,25,54,0,stop,0
+46,bangla,একটি দোকানে কলম বিক্রি হয় প্রতিটি 10 টাকায় এবং খাতা বিক্রি হয় প্রতিটি 50 টাকায়। রিনা 4টি কলম ও 2টি খাতা কিনে 200 টাকার একটি নোট দেয়। সে কত টাকা ফেরত পাবে? ধাপগুলো দেখাও।,"রিনা কলম ও খাতা কিনে পেয়ে গিয়েছে:
+
+- 4 টি কলম বিক্রি করা হয় 4 x 10 = 40 টাকা
+- 2 টি খাতা বিক্রি করা হয় 2 x 50 = 100 টাকা
+
+সুতরাং তার কলম ও খাতা বিক্রি থেকে পেয়ে যাওয়া টাকা মোটের মধ্যে 40 + 100 = 140 টাকা
+
+রিনা একটি 200 টাকা নোট দিয়েছে, তাই তার ফেরত ",208,256,0.00018480,29.662,long,25,183,1,length,0
+47,english,"Read this passage: ""Rice is the main food of Bangladesh. Most farmers grow it in the monsoon season. Heavy rain helps the crop, but floods can destroy it. Many families depend on the harvest for their income."" Summarise it in two sentences.","Rice is the primary crop in Bangladesh, grown during the monsoon season when heavy rain benefits the crop, but floods can severely damage it. Many families rely on rice harvests for their income.",78,41,0.00003630,13.903,long,25,53,0,stop,0
+47,bangla,"এই অনুচ্ছেদটি পড়ো: ""ভাত বাংলাদেশের প্রধান খাদ্য। বেশিরভাগ কৃষক বর্ষাকালে ধান চাষ করেন। ভারী বৃষ্টি ফসলের জন্য উপকারী, কিন্তু বন্যা ফসল নষ্ট করে দিতে পারে। অনেক পরিবার আয়ের জন্য ফসল কাটার ওপর নির্ভর করে।"" এটি দুই বাক্যে সারসংক্ষেপ করো।","ভাত বাংলাদেশের প্রধান খাদ্য। ধান বর্ষাকালে চাষ করা হয়, যা ফসল উন্নয়ন করে দেয় কিন্তু বন্যা ফসল নষ্ট করে দেয়। ফসল কাটার মাধ্যমে অনেক পরিবার আয়ের জন্য আহার পান।",271,169,0.00014205,33.970,long,25,246,0,stop,0
+48,english,"I want to learn programming but I have never written any code. I can study one hour every day after work. Which language should I start with, and how should I plan my first month?","For your first month, you should start with Python. Here's a plan for your first month:
+
+1. **Learn the Basics of Python**: Start with the basics of Python syntax, data types, control structures (if-else, loops), and functions. You can find many free online courses and tutorials on platforms like Codecademy, Coursera, or freeCodeCamp.
+
+2. **Practice with Projects**: Try to solve simple problems or small projects. Websites like HackerRank or LeetCode can help you practice coding problems.
+
+3. **Read Documentation**: Get familiar with Python's official documentation. Understanding how to use Python libraries and modules is crucial.
+
+4. **Join a Community**: Engage with other learners and experienced programmers. Platforms like Reddit (r/learnpython), Stack Overflow, or local meetups can be helpful.
+
+In your first month, aim to dedicate at least 30 minutes to 1 hour daily to learning and practicing. Consistency is key, so try to stick to your study schedule as much as possible.",63,211,0.00013605,38.249,long,25,38,0,stop,0
+48,bangla,"আমি প্রোগ্রামিং শিখতে চাই, কিন্তু আগে কখনো কোড লিখিনি। আমি প্রতিদিন কাজের পর এক ঘণ্টা পড়াশোনা করতে পারি। কোন ভাষা দিয়ে শুরু করা উচিত এবং প্রথম মাসের পরিকল্পনা কেমন হবে?","আপনি প্রোগ্রামিং শিখতে চান এবং আপনি এক ঘণ্টা প্রতিদিন পড়াশোনা করতে পারেন, তাহলে আপনি একটি প্রোগ্রামিং ভাষা দিয়ে শুরু করতে পারেন। প্রথম মাসের পরিকল্পনা হলো আপনি একটি প্রোগ্রামিং ভাষা শিখতে থাকুন এবং একটি মূল্যায়ন প্রোগ্রাম লিখতে থাকুন। প",205,256,0.00018435,50.183,long,25,180,1,length,0
+49,english,"Our school wants to start a recycling programme. Students will separate paper, plastic and glass into three bins. Write a short announcement that explains the idea and asks everyone to join.","Attention all students! Our school is excited to introduce a new recycling programme to reduce waste and protect our environment. We will be separating paper, plastic, and glass into designated bins. Your participation is crucial for making this program a success. Let's work together to make our school more sustainable!",59,59,0.00004425,15.029,long,25,34,0,stop,0
+49,bangla,"আমাদের স্কুল একটি পুনর্ব্যবহার কর্মসূচি শুরু করতে চায়। শিক্ষার্থীরা কাগজ, প্লাস্টিক ও কাচ আলাদা করে তিনটি ডাস্টবিনে ফেলবে। কর্মসূচিটির ধারণা ব্যাখ্যা করে এবং সবাইকে যোগ দিতে অনুরোধ করে একটি ছোট ঘোষণা লেখো।","ভোটালি, 
+
+আমরা এই পুনর্ব্যবহার কর্মসূচি শুরু করতে চাই। শিক্ষার্থীরা কাগজ, প্লাস্টিক ও কাচ বিনা করে তিনটি ডাস্টবিনে ফেলবে। এই কর্মসূচিটি ব্যাখ্যা করা হল এবং সবাইকে যোগ দেয়া হবে। 
+
+স্কুলের সকল লোকেরা এই কর্মসূচি পালন করে যাওয়ার জন্য সম্মত। 
+
+আমরা এ",245,256,0.00019035,27.620,long,25,220,1,length,0
+50,english,Explain the difference between a virus and a bacterium. Mention one disease caused by each. Keep the answer under five sentences.,"Viruses are non-living entities that replicate inside host cells, while bacteria are living cells that can cause disease. HIV causes AIDS, a virus. Strep throat is caused by Streptococcus bacteria.",50,43,0.00003330,15.269,long,25,25,0,stop,0
+50,bangla,ভাইরাস ও ব্যাকটেরিয়ার মধ্যে পার্থক্য ব্যাখ্যা করো। প্রতিটি দ্বারা সৃষ্ট একটি করে রোগের নাম বলো। উত্তর পাঁচ বাক্যের কম রাখো।,"ভাইরাস বিষাক্ত, ব্যাকটেরিয়া শিল্লক।",154,38,0.00004590,22.230,long,25,129,0,stop,0

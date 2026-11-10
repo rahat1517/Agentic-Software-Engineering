@@ -1,0 +1,12 @@
+{
+  "model": "qwen2.5:3b",
+  "system_prompt": "You are a helpful assistant. Answer briefly and clearly.",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 256,
+    "num_ctx": 4096
+  },
+  "baseline_tokens": 25,
+  "fresh_state_per_call": true
+}

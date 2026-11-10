@@ -1,0 +1,51 @@
+id	category	english	bangla
+1	question	What is the capital of Bangladesh?	বাংলাদেশের রাজধানী কী?
+2	question	Who wrote the national anthem of Bangladesh?	বাংলাদেশের জাতীয় সংগীত কে লিখেছেন?
+3	question	How many days are there in a leap year?	একটি অধিবর্ষে কতদিন থাকে?
+4	question	Which is the longest river in the world?	বিশ্বের দীর্ঘতম নদী কোনটি?
+5	question	Why is the sky blue?	আকাশ নীল কেন?
+6	question	What is the largest planet in the solar system?	সৌরজগতের সবচেয়ে বড় গ্রহ কোনটি?
+7	question	Where are the Sundarbans located?	সুন্দরবন কোথায় অবস্থিত?
+8	question	What do bees make?	মৌমাছি কী তৈরি করে?
+9	question	How many continents are there on Earth?	পৃথিবীতে কয়টি মহাদেশ আছে?
+10	question	When did Bangladesh become independent?	বাংলাদেশ কবে স্বাধীন হয়েছে?
+11	instruction	Write a short poem about rain.	বৃষ্টি নিয়ে একটি ছোট কবিতা লেখো।
+12	instruction	List three healthy breakfast foods.	স্বাস্থ্যকর সকালের নাস্তার তিনটি খাবারের নাম লেখো।
+13	instruction	"Translate ""thank you"" into Spanish."	"""ধন্যবাদ"" কথাটি স্প্যানিশ ভাষায় অনুবাদ করো।"
+14	instruction	Suggest a name for a pet cat.	আমার পোষা বিড়ালের জন্য একটি নাম বলো।
+15	instruction	Write a polite email asking for a day off.	একদিনের ছুটি চেয়ে একটি ভদ্র ইমেইল লেখো।
+16	instruction	Describe how to make a cup of tea in three steps.	তিনটি ধাপে এক কাপ চা বানানোর পদ্ধতি বর্ণনা করো।
+17	instruction	Suggest two ways to save water at home.	ঘরে পানি সাশ্রয় করার দুটি উপায় বলো।
+18	instruction	Write a one-line slogan for a bookshop.	একটি বইয়ের দোকানের জন্য এক লাইনের স্লোগান লেখো।
+19	instruction	Sort these fruits alphabetically: banana, apple, mango.	এই ফলগুলো বর্ণানুক্রমে সাজাও: কলা, আপেল, আম।
+20	instruction	"Rewrite this sentence in the past tense: ""She walks to school."""	"এই বাক্যটি অতীত কালে লেখো: ""সে হেঁটে স্কুলে যায়।"""
+21	explanation	Explain what photosynthesis is in two sentences.	সালোকসংশ্লেষণ কী তা দুই বাক্যে ব্যাখ্যা করো।
+22	explanation	Explain what inflation means.	মুদ্রাস্ফীতি বলতে কী বোঝায় তা ব্যাখ্যা করো।
+23	explanation	What is the difference between weather and climate?	আবহাওয়া ও জলবায়ুর মধ্যে পার্থক্য কী?
+24	explanation	Explain how a vaccine works in simple words.	সহজ ভাষায় ব্যাখ্যা করো টিকা কীভাবে কাজ করে।
+25	explanation	What is an algorithm?	অ্যালগরিদম কী?
+26	explanation	Explain why the moon has phases.	চাঁদের কলার পরিবর্তন কেন হয় তা ব্যাখ্যা করো।
+27	explanation	What does a bank do?	ব্যাংক কী কাজ করে?
+28	explanation	Explain what a database is to a ten-year-old child.	দশ বছরের একটি শিশুকে ডেটাবেস কী তা বুঝিয়ে বলো।
+29	arithmetic	What is 17 plus 25?	17 যোগ 25 কত?
+30	arithmetic	What is 144 divided by 12?	144 কে 12 দিয়ে ভাগ করলে কত হয়?
+31	arithmetic	Multiply 23 by 7.	23 কে 7 দিয়ে গুণ করো।
+32	arithmetic	What is 15 percent of 200?	200-এর 15 শতাংশ কত?
+33	arithmetic	If a book costs 120 taka and I buy 3 books, how much do I pay?	একটি বইয়ের দাম 120 টাকা হলে 3টি বই কিনতে কত টাকা লাগবে?
+34	arithmetic	What is the square root of 81?	81-এর বর্গমূল কত?
+35	arithmetic	A train travels 60 km in one hour. How far does it go in 4 hours?	একটি ট্রেন এক ঘণ্টায় 60 কিলোমিটার যায়। 4 ঘণ্টায় এটি কত দূর যাবে?
+36	arithmetic	What is 1000 minus 357?	1000 থেকে 357 বিয়োগ করলে কত হয়?
+37	summarise	"Summarise in one sentence: ""The library opens at nine and closes at five, and members can borrow up to three books for two weeks."""	"এক বাক্যে সারসংক্ষেপ করো: ""লাইব্রেরি সকাল নয়টায় খোলে এবং বিকাল পাঁচটায় বন্ধ হয়, আর সদস্যরা দুই সপ্তাহের জন্য সর্বোচ্চ তিনটি বই ধার নিতে পারেন।"""
+38	summarise	"Summarise: ""Heavy rain flooded several streets in the city yesterday, and many people were late for work."""	"সংক্ষেপে লেখো: ""গতকাল ভারী বৃষ্টিতে শহরের বেশ কয়েকটি রাস্তা প্লাবিত হয়েছে এবং অনেক মানুষ কর্মস্থলে দেরিতে পৌঁছেছেন।"""
+39	summarise	"Give a short title for this sentence: ""Farmers in the village started using solar pumps to irrigate their fields."""	"এই বাক্যের জন্য একটি ছোট শিরোনাম দাও: ""গ্রামের কৃষকেরা জমিতে সেচ দেওয়ার জন্য সৌর পাম্প ব্যবহার শুরু করেছেন।"""
+40	summarise	"Shorten this sentence: ""Due to the fact that it was raining, we decided to stay at home."""	"এই বাক্যটি ছোট করে লেখো: ""বৃষ্টি হচ্ছিল বলে আমরা সিদ্ধান্ত নিয়েছিলাম যে আমরা বাড়িতে থাকব।"""
+41	summarise	"Summarise in five words: ""The new park has a playground, a lake and a small cafe."""	"পাঁচ শব্দে সারসংক্ষেপ করো: ""নতুন পার্কটিতে একটি খেলার মাঠ, একটি লেক এবং একটি ছোট ক্যাফে আছে।"""
+42	summarise	"What is the main idea of this sentence? ""Regular exercise keeps the body strong and the mind calm."""	"এই বাক্যের মূল ভাব কী? ""নিয়মিত ব্যায়াম শরীরকে সবল ও মনকে শান্ত রাখে।"""
+43	summarise	"Summarise: ""The company hired twenty new workers this month because orders have doubled."""	"সংক্ষেপে লেখো: ""অর্ডার দ্বিগুণ হয়ে যাওয়ায় কোম্পানিটি এই মাসে বিশজন নতুন কর্মী নিয়োগ করেছে।"""
+44	long	I am planning a trip to Cox's Bazar with my family next month. We will travel by bus and stay for three nights in a small hotel near the beach. Please suggest a simple plan for each day and tell me what to pack.	আমি আগামী মাসে পরিবারের সাথে কক্সবাজার বেড়াতে যাওয়ার পরিকল্পনা করছি। আমরা বাসে যাব এবং সমুদ্রসৈকতের কাছে একটি ছোট হোটেলে তিন রাত থাকব। অনুগ্রহ করে প্রতিদিনের জন্য একটি সহজ পরিকল্পনা দাও এবং কী কী সঙ্গে নিতে হবে তা বলো।
+45	long	My neighbour's dog barks loudly every night and I cannot sleep. I want to talk to him without starting a fight. Write a short, friendly message that I can send to him.	আমার প্রতিবেশীর কুকুর প্রতি রাতে জোরে ডাকে এবং আমি ঘুমাতে পারি না। ঝগড়া না বাধিয়ে আমি তাঁর সাথে কথা বলতে চাই। তাঁকে পাঠানোর জন্য একটি ছোট ও বন্ধুত্বপূর্ণ বার্তা লিখে দাও।
+46	long	A shop sells pens for 10 taka each and notebooks for 50 taka each. Rina buys 4 pens and 2 notebooks and pays with a 200 taka note. How much change should she get back? Show your steps.	একটি দোকানে কলম বিক্রি হয় প্রতিটি 10 টাকায় এবং খাতা বিক্রি হয় প্রতিটি 50 টাকায়। রিনা 4টি কলম ও 2টি খাতা কিনে 200 টাকার একটি নোট দেয়। সে কত টাকা ফেরত পাবে? ধাপগুলো দেখাও।
+47	long	"Read this passage: ""Rice is the main food of Bangladesh. Most farmers grow it in the monsoon season. Heavy rain helps the crop, but floods can destroy it. Many families depend on the harvest for their income."" Summarise it in two sentences."	"এই অনুচ্ছেদটি পড়ো: ""ভাত বাংলাদেশের প্রধান খাদ্য। বেশিরভাগ কৃষক বর্ষাকালে ধান চাষ করেন। ভারী বৃষ্টি ফসলের জন্য উপকারী, কিন্তু বন্যা ফসল নষ্ট করে দিতে পারে। অনেক পরিবার আয়ের জন্য ফসল কাটার ওপর নির্ভর করে।"" এটি দুই বাক্যে সারসংক্ষেপ করো।"
+48	long	I want to learn programming but I have never written any code. I can study one hour every day after work. Which language should I start with, and how should I plan my first month?	আমি প্রোগ্রামিং শিখতে চাই, কিন্তু আগে কখনো কোড লিখিনি। আমি প্রতিদিন কাজের পর এক ঘণ্টা পড়াশোনা করতে পারি। কোন ভাষা দিয়ে শুরু করা উচিত এবং প্রথম মাসের পরিকল্পনা কেমন হবে?
+49	long	Our school wants to start a recycling programme. Students will separate paper, plastic and glass into three bins. Write a short announcement that explains the idea and asks everyone to join.	আমাদের স্কুল একটি পুনর্ব্যবহার কর্মসূচি শুরু করতে চায়। শিক্ষার্থীরা কাগজ, প্লাস্টিক ও কাচ আলাদা করে তিনটি ডাস্টবিনে ফেলবে। কর্মসূচিটির ধারণা ব্যাখ্যা করে এবং সবাইকে যোগ দিতে অনুরোধ করে একটি ছোট ঘোষণা লেখো।
+50	long	Explain the difference between a virus and a bacterium. Mention one disease caused by each. Keep the answer under five sentences.	ভাইরাস ও ব্যাকটেরিয়ার মধ্যে পার্থক্য ব্যাখ্যা করো। প্রতিটি দ্বারা সৃষ্ট একটি করে রোগের নাম বলো। উত্তর পাঁচ বাক্যের কম রাখো।

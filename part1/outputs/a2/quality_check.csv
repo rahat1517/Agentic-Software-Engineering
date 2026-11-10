@@ -1,0 +1,64 @@
+id,english_prompt,english_output,bangla_prompt,bangla_output,bangla_as_correct_and_useful (yes/no),your_comment
+1,What is the capital of Bangladesh?,The capital of Bangladesh is Dhaka.,বাংলাদেশের রাজধানী কী?,বাংলাদেশের রাজধানী হল কোরিয়া।,,
+5,Why is the sky blue?,"The sky appears blue because of the way Earth's atmosphere scatters sunlight. Blue light is scattered more than other colors because it travels as shorter, smaller waves. This scattering is called Rayleigh scattering, and it causes the sky to appear blue during the day.",আকাশ নীল কেন?,"আকাশ নীল হয় কারণ পৃথিবীর ভেতর বায়ুমণ্ডলের রং নীল হলে, আকাশ তার উপর প্রবেশ করে নীল হয়। এটি পৃথিবীর ভেতর বায়ুমণ্ডলের রং এবং আকাশের রং মধ্যে একটি প্রবাহিত সমতল বিন্দুতে সমান রেখার উপর প্রবেশ করে নীল হয়।",,
+15,Write a polite email asking for a day off.,"Subject: Request for Day Off
+
+Dear [Manager's Name],
+
+I hope this email finds you well. I am writing to request a day off on [specific date]. I understand that this may cause some inconvenience, but I am currently dealing with a personal matter that requires my attention.
+
+I am more than willing to cover any shifts or responsibilities that may arise during my absence. Please let me know if there are any specific arrangements or tasks I should prepare for.
+
+Thank you for your understanding and support.
+
+Best regards,
+[Your Name]",একদিনের ছুটি চেয়ে একটি ভদ্র ইমেইল লেখো।,"স্যার,
+
+আজকের একদিনের ছুটি আমাদের বিশেষভাবে আশ্চর্যজনক এবং প্রিমিটিভ হবে। এই ছুটির মাধ্যমে আমরা নিজেদের প্রাণপণে প্রেম করা একটি প্রাকৃতিক জায়গায় থাকতে পারি। এটি আমাদের মনে প্রবেশ করে আমাদের জীবনের সবচেয়ে প্রাথমিক অংশ পরিচালনা করবে।
+
+আমাদের এই ছুট",,
+21,Explain what photosynthesis is in two sentences.,"Photosynthesis is the process by which plants convert light energy into chemical energy stored in glucose, using sunlight, carbon dioxide, and water.",সালোকসংশ্লেষণ কী তা দুই বাক্যে ব্যাখ্যা করো।,"সালোকসংশ্লেষণ: এক বাক্যে দুটি বিভিন্ন সামগ্রিক বা সামঞ্জস্যগুলির মধ্যে সম্পর্ক বা সম্পর্ক সংযুক্ত করে।
+
+অনুবাদ: The identification of different aspects or topics within a sentence and their connection or relationship.",,
+32,What is 15 percent of 200?,30,200-এর 15 শতাংশ কত?,"200 का 15% = 200 * (15/100) = 30
+
+इसलिए, 200-এর 15 শতাংশ 30 হবে।",,
+35,A train travels 60 km in one hour. How far does it go in 4 hours?,The train would travel 240 km in 4 hours.,একটি ট্রেন এক ঘণ্টায় 60 কিলোমিটার যায়। 4 ঘণ্টায় এটি কত দূর যাবে?,"একটি ট্রেন এক ঘণ্টায় 60 কিলোমিটার যায়, তাহলে 4 ঘণ্টায় তার যান দূরত্ব হবে 60 * 4 = 240 কিলোমিটার।",,
+38,"Summarise: ""Heavy rain flooded several streets in the city yesterday, and many people were late for work.""","Heavy rain caused flooding in several streets, making many people late for work.","সংক্ষেপে লেখো: ""গতকাল ভারী বৃষ্টিতে শহরের বেশ কয়েকটি রাস্তা প্লাবিত হয়েছে এবং অনেক মানুষ কর্মস্থলে দেরিতে পৌঁছেছেন।""",গতকালে শহরের বেশ কয়েকটি রাস্তা বৃষ্টির ফলে প্লাবিত হয়েছিল এবং অনেক মানুষ কর্মস্থলে দেরিতে পৌঁছেছিলেন।,,
+43,"Summarise: ""The company hired twenty new workers this month because orders have doubled.""",The company hired 20 new workers this month due to a doubling of orders.,"সংক্ষেপে লেখো: ""অর্ডার দ্বিগুণ হয়ে যাওয়ায় কোম্পানিটি এই মাসে বিশজন নতুন কর্মী নিয়োগ করেছে।""","মাসে কোম্পানি নতুন কর্মীদের নিয়োগ করেছে, কারণ অর্ডার দ্বিগুণ হয়ে গিয়েছে।",,
+44,I am planning a trip to Cox's Bazar with my family next month. We will travel by bus and stay for three nights in a small hotel near the beach. Please suggest a simple plan for each day and tell me what to pack.,"### Day 1:
+- **Morning:** Arrive in Cox's Bazar. Check into your hotel and freshen up.
+- **Afternoon:** Explore the nearby beach and enjoy the sea breeze. Try some local seafood.
+- **Evening:** Relax at the hotel or take a leisurely walk along the beach.
+
+### Day 2:
+- **Morning:** Visit the Cox's Bazar Beach Park for a more organized beach experience.
+- **Afternoon:** Take a short trip to the nearby Teknaf Point, a popular spot for bird watching.
+- **Evening:** Enjoy a dinner at a local restaurant and perhaps watch the sunset.
+
+### Day 3:
+- **Morning:** Take a trip to the Cox's Bazar Zoo to see the local wildlife.
+- **Afternoon:** Visit the Cox's Bazar Museum to learn about the history and culture of the area.
+- **Evening:** Have a farewell dinner at a local restaurant and spend the night in the hotel.
+
+### Packing List:
+- **Clothing:** Lightweight, breathable clothing (t-shirts, shorts, swimsuits, and a light jacket for cooler evenings).
+- **Footwear:** Comfortable walking shoes for exploring.
+- **Toiletries:** Sunscreen, insect repellent, and",আমি আগামী মাসে পরিবারের সাথে কক্সবাজার বেড়াতে যাওয়ার পরিকল্পনা করছি। আমরা বাসে যাব এবং সমুদ্রসৈকতের কাছে একটি ছোট হোটেলে তিন রাত থাকব। অনুগ্রহ করে প্রতিদিনের জন্য একটি সহজ পরিকল্পনা দাও এবং কী কী সঙ্গে নিতে হবে তা বলো।,"প্রতিদিনের পরিকল্পনা:
+
+1. সকালে: পানি খাওয়া, পানি খাওয়ার পর একটি খাবার স্বাদহীন পানি খাওয়া, পানি খাওয়ার পর একটি খাবার স্বাদহীন পানি খাওয়া।
+
+2. মধ্যরাত: সৈকের পানি খাওয়া, সৈকের পানি খাওয়ার পর একটি খাবার স্বাদহীন পানি খাওয়া।
+
+3. সামান্য সময",,
+48,"I want to learn programming but I have never written any code. I can study one hour every day after work. Which language should I start with, and how should I plan my first month?","For your first month, you should start with Python. Here's a plan for your first month:
+
+1. **Learn the Basics of Python**: Start with the basics of Python syntax, data types, control structures (if-else, loops), and functions. You can find many free online courses and tutorials on platforms like Codecademy, Coursera, or freeCodeCamp.
+
+2. **Practice with Projects**: Try to solve simple problems or small projects. Websites like HackerRank or LeetCode can help you practice coding problems.
+
+3. **Read Documentation**: Get familiar with Python's official documentation. Understanding how to use Python libraries and modules is crucial.
+
+4. **Join a Community**: Engage with other learners and experienced programmers. Platforms like Reddit (r/learnpython), Stack Overflow, or local meetups can be helpful.
+
+In your first month, aim to dedicate at least 30 minutes to 1 hour daily to learning and practicing. Consistency is key, so try to stick to your study schedule as much as possible.","আমি প্রোগ্রামিং শিখতে চাই, কিন্তু আগে কখনো কোড লিখিনি। আমি প্রতিদিন কাজের পর এক ঘণ্টা পড়াশোনা করতে পারি। কোন ভাষা দিয়ে শুরু করা উচিত এবং প্রথম মাসের পরিকল্পনা কেমন হবে?","আপনি প্রোগ্রামিং শিখতে চান এবং আপনি এক ঘণ্টা প্রতিদিন পড়াশোনা করতে পারেন, তাহলে আপনি একটি প্রোগ্রামিং ভাষা দিয়ে শুরু করতে পারেন। প্রথম মাসের পরিকল্পনা হলো আপনি একটি প্রোগ্রামিং ভাষা শিখতে থাকুন এবং একটি মূল্যায়ন প্রোগ্রাম লিখতে থাকুন। প",,
