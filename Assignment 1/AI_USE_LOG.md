@@ -1,6 +1,6 @@
 # AI-assistant use log
 
-A coding assistant (Claude Code) wrote the code in this folder. I reviewed it before committing.
+A coding assistant wrote the code in this folder. I reviewed it before committing.
 
 | What it wrote | Test that proves it | What I reviewed |
 |---|---|---|
