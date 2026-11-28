@@ -1,0 +1,5 @@
+{"id": 1, "title": "CSE-301 midterm exam", "category": "exam", "date": "2025-12-12", "department": "CSE", "location": "Room 405"}
+{"id": 2, "title": "University closed for Victory Day", "category": "holiday", "date": "2025-12-16", "department": null, "location": null}
+{"id": 3, "title": "Spring semester fee deadline", "category": "fee", "date": "2026-01-10", "department": "EEE", "location": null}
+{"id": 4, "title": "Seminar on Artificial Intelligence", "category": "event", "date": "2025-12-20", "department": "Physics", "location": "Main Auditorium"}
+{"id": 5, "title": "Math-101 make-up class", "category": "class", "date": "2025-12-08", "department": null, "location": null}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "type": "object",
+  "properties": {
+    "title": {"type": "string"},
+    "category": {"type": "string", "enum": ["exam", "holiday", "event", "fee", "class"]},
+    "date": {"type": "string"},
+    "department": {"type": "string"},
+    "location": {"type": "string"}
+  },
+  "required": ["title", "category", "date"]
+}
